@@ -1,2 +1,2 @@
 # V77-port-for-old-vr-menu-
-this is a copy of the v77 prot for vr
+v77 port is a copy of the old ui menu for vr still working on how im gonna make it look 
